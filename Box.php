@@ -2,8 +2,8 @@
 
 namespace insolita\wgadminlte;
 
-use yii\bootstrap\ButtonGroup;
-use yii\bootstrap\Widget;
+use yii\bootstrap5\ButtonGroup;
+use yii\bootstrap5\Widget;
 use yii\helpers\Html;
 use yii\web\JsExpression;
 

@@ -2,7 +2,7 @@
 
 namespace insolita\wgadminlte;
 
-use \yii\bootstrap\Widget;
+use \yii\bootstrap5\Widget;
 use yii\helpers\Html;
 
 /**

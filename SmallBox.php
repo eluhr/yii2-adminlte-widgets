@@ -3,7 +3,7 @@
 namespace insolita\wgadminlte;
 
 use yii\helpers\Html;
-use yii\bootstrap\Widget;
+use yii\bootstrap5\Widget;
 
 /**
  * SmallBox for AdminLte
